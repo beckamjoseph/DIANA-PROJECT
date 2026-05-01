@@ -1,0 +1,43 @@
+# .streamlit/config.toml
+# Streamlit Configuration for SME Cyber Exposure Dashboard
+# Author: Adeka Ene Diana | BHU/22/04/09/0019
+
+[theme]
+# Primary colour for buttons, highlights, and progress bars
+primaryColor = "#2c3e50"
+
+# Background colour of the main app area
+backgroundColor = "#f4f6f9"
+
+# Background colour of the sidebar and input fields
+secondaryBackgroundColor = "#e8ecef"
+
+# Colour for most text
+textColor = "#2c3e50"
+
+# Font used throughout the app
+font = "sans serif"
+
+[server]
+# Port to run the Streamlit app on (default 8501)
+port = 8501
+
+# Allow running on all network interfaces (needed for cloud deployment)
+address = "0.0.0.0"
+
+# Disable CORS for development — enable in production
+enableCORS = false
+
+# Enable XSRF protection (keep enabled in production)
+enableXsrfProtection = true
+
+# Maximum file upload size in MB
+maxUploadSize = 10
+
+[browser]
+# Show Streamlit watermark in the corner (set false to hide)
+gatherUsageStats = false
+
+[runner]
+# Fast rerun on file changes during development
+fastReruns = true

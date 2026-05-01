@@ -1,0 +1,11 @@
+# Simple dependencies for the SME Cyber Exposure Dashboard
+
+streamlit
+pandas
+plotly
+python-nmap
+shodan
+python-dotenv
+
+# sqlite3 comes with Python, so it is not installed here.
+# Nmap itself must also be installed on the computer if USE_REAL_NMAP=true.

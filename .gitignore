@@ -1,0 +1,54 @@
+# .gitignore
+# SME Cyber Exposure Dashboard - Git Ignore Rules
+# Author: Adeka Ene Diana | BHU/22/04/09/0019
+
+# ── Environment & Secrets ─────────────────────────────────────────────────
+.env                  # Contains API keys — NEVER commit this
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual Environment ───────────────────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+
+# ── Database (do not commit scan data to Git) ─────────────────────────────
+data/*.db
+data/*.sqlite
+
+# ── Streamlit ─────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS Files ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────────────────
+*.log
+logs/
